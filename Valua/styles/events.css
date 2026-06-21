@@ -1,0 +1,65 @@
+.events {
+    display: flex;
+    justify-content: space-around;
+    margin: 6vh 0;
+}
+
+
+.events-info {
+    color: #fff;
+    width: 56vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 0 6vh 0;
+}
+
+.eventsText {
+    width: 50vw;
+    height: auto;
+    font-size: 38px;
+    padding: 0 30px 30px 30px;
+    font-family: "AlumniSans";
+}
+
+
+.eventsZag {
+    font-size: 64px;
+    text-align: center;
+    font-family: "Caveat";
+}
+
+
+.eventsImage {
+    width: 32vw;
+    height: 73vh;
+    margin: 5vh 0;
+    border: 1px solid #FFFFFF;
+}
+
+.slider {
+    background-color: #fff;
+    width: 56vw;
+    height: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.slider-circle {
+    background-color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    box-shadow: 6px 6px 6px black;
+    transition: background-color 0.25s ease;
+}
+
+
+.slider-circle:hover {
+    background-color: #AEAEAE;
+}
+
+.slider-circle-active {
+    background-color: #5c5c5c;
+}

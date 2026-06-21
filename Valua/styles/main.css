@@ -1,0 +1,84 @@
+.start-main {
+    
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin: 6vh 0;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center
+}
+.start-main > * {
+    padding: 5vh 0;
+}
+
+
+.start-main #zag {
+    width: 53vw;
+    text-align: center;
+    font-size: 96px;
+    font-family: 'Caveat';
+}
+
+.line-hor-mid-1 {
+    background-color: #fff;
+    background-clip: content-box;
+    height: 4px;
+    width: 46vw;    
+}
+
+#photo-main-1 {
+    width: 46vw;
+    height: 80vh;
+}
+
+.text-main-1 {
+    font-size: 40px;
+    width: 65vw;
+    font-family: "AlumniSans";
+}
+
+.line-hor-mid-2 {
+    width: 65vw;
+    height: 4px;
+    background-color: #fff;
+    background-clip: content-box;
+    padding: 0;
+}
+
+.main-img-txt {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 7.5vh 0;
+}
+
+#photo-main-2 {
+    width: 39vw;
+    height: 64vh;
+}
+
+#text-main-2 {
+    font-size: 34px;
+    color: #fff;
+    width: 35vw;
+    font-family: 'AlumniSans';
+}
+
+#text-main-3 {
+    font-size: 34px;
+    color: #fff;
+    width: 55vw;
+    font-family: "AlumniSans";
+}
+
+#photo-main-3 {
+    width: 24vw;
+    height: 62vh;
+}
+
+.text-main-under {
+    width: 72vw;
+    font-size: 32px;
+}
